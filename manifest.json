@@ -10,6 +10,9 @@
     },
     "linux-aarch64": {
       "linked-libraries": ["SDL3", "SDL3_image", "SDL3_ttf", "SDL3_mixer"]
+    },
+    "mingw-x64": {
+      "linked-libraries": ["SDL3", "SDL3_image", "SDL3_ttf", "SDL3_mixer"]
     }
   }
 }
