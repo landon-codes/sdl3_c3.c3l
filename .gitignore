@@ -10,16 +10,6 @@ out/
 *.bc
 *.s
 
-# Native shared/static libraries
-# SDL might be included in the repository future if popular
-# request arises.
-*.so
-*.so.*
-*.dll
-*.dylib
-*.a
-*.lib
-
 # Editor configs
 .vscode/
 .idea/
