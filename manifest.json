@@ -4,7 +4,6 @@
   "authors": ["landon-codes"],
   "langrev": "1",
   "sources": ["src/**", "sdl3.c3i"],
-  "linklib_dir": "libs",
   "targets": {
     "linux-x64": {
       "linked-libraries": ["SDL3", "SDL3_image", "SDL3_ttf", "SDL3_mixer"]
